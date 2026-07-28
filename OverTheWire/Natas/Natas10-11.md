@@ -16,3 +16,7 @@ using nmap
 -> nmap -sV 10.49.158.28
 
 -> nmap -sC -sV 10.49.158.28 (-sC runs nmaps autmated scripts)
+
+#2 Exploitation
+
+-> searchsploit smb windows 
