@@ -19,4 +19,5 @@ using nmap
 
 #2 Exploitation
 
--> searchsploit smb windows 
+-> searchsploit smb windows 10.49.158.28 
+(MS17-010 AKA Eternal blue)
