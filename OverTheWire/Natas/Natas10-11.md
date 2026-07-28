@@ -12,3 +12,5 @@ questions for recon
 #1.1 Scanning
 using nmap
 -> nmap 10.10.158.28
+
+-> nmap -sV 10.49.158.28
