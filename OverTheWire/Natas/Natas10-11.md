@@ -25,3 +25,5 @@ using nmap
  -> msfconsole
  -> search eternalblue
  -> use 0
+
+ -> set RHOSTS <target-ip>
