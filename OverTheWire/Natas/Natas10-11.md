@@ -27,3 +27,5 @@ using nmap
  -> use 0
 
  -> set RHOSTS <target-ip>
+ -> set LHOSTS <current-ip>
+ 
