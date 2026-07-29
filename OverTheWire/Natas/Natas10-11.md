@@ -28,4 +28,5 @@ using nmap
 
  -> set RHOSTS <target-ip>
  -> set LHOSTS <current-ip>
- 
+ -> check (shows if target is vulnerable)
+ -> exploit
